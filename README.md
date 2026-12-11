@@ -1,7 +1,7 @@
 # DermaKI · Präsentationsprototyp
 
-Statische Browser-Demo auf Basis der freigegebenen Figma-Frames. Die Bildschirmgestaltung wird aus den exportierten Frames gerendert. Klickflächen verknüpfen die Screens und simulieren Analyse und Übertragung mit Beispieldaten.
+Responsive HTML- und CSS-Oberfläche mit einem simulierten Beispielablauf. Fotos und Körperansichten stammen aus der Figma-Vorlage. Die Demo sendet keine Bilder oder Befunde an ein Backend. Die Aktion „An tomedo übertragen“ ist simuliert. PDF-Export öffnet die Druckansicht des Browsers.
 
-Lokal mit einem statischen HTTP-Server starten, etwa mit `python -m http.server 8080`. Dann http://localhost:8080 öffnen.
+Lokal mit `python -m http.server 8080` starten. Danach http://localhost:8080 öffnen.
 
-Für GitHub Pages im Repository unter **Settings → Pages → Source** die Option **GitHub Actions** wählen und den Workflow **GitHub Pages** auf `main` starten. Ein Build-Schritt ist nicht erforderlich.
+GitHub Pages veröffentlicht den statischen Prototyp bei Änderungen auf `main` über den Workflow **GitHub Pages**.
